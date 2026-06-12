@@ -85,7 +85,7 @@ class ViolTuning:
             string_1, string_2 = these_pitches[i], other_pitches[i]
             distance = abs(string_1 - string_2)
             total_distance += distance
-        print(total_distance)
+
         ## now we actually want to assign the difference to BOTH objects, since the distance is the same either way
         ## NOTE: we the keys in the relationship distance dict are going to be the object itself
         self.set_relationship_distance(other_tuning, total_distance)
